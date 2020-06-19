@@ -1,0 +1,3 @@
+# Declaración de la situación: 
+
+El pico y placa genera cambios constantemente en sus horarios y en los vehículos que estarán restringidos, también hace adaptaciones como el "pico y placa ambiental". Los medios generan información confusa y con demasiado texto innecesario, y además la información que se encuentra en internet no siempre es verídica, y esto ha generado una necesidad en las personas de utilizar un sistema que brinde información clara y concisa, que además le genere un recordatorio de los días que tienen pico y placa para evitar sanciones o comparendos.
