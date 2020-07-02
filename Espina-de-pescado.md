@@ -1,0 +1,1 @@
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/Espina%20de%20pescado.jpeg)
