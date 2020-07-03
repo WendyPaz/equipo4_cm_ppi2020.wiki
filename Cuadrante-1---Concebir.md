@@ -37,7 +37,7 @@ ________________________________________________________________________________
 
 Nombre : Administrador
 
-Función : propietario
+Función : Propietario
 
 Relevancia: Alta
 
@@ -51,7 +51,7 @@ Conocimiento : Este administrador debe conocer el código para resolver los posi
 
 Disponibilidad: Depende del usuario
 
-Objetivos: éste es el administrador por lo tanto necesita poner todo su empeño para desarrollar está aplicación lo más pronto posible y debe poseer los conocimientos para arreglar fallos presentados
+Objetivos: Éste es el administrador por lo tanto necesita poner todo su empeño para desarrollar está aplicación lo más pronto posible y debe poseer los conocimientos para arreglar fallos presentados
 
 _______________________________________________________________________________________________________________________________________________________
 
