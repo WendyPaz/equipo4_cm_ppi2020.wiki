@@ -78,3 +78,4 @@ ________________________________________________________________________________
 Es un servicio para conductores que olvidan constantemente los días en los que tienen pico y placa se llama Physco (Pico y placa, Herramientas Y Soluciones Completas y Ordenadas) y es una aplicación móvil que permitirá ver los días los cuales le corresponden pico y placa, brindando además alternativas de sistemas de transporte limpio (Metro, EnCicla) a diferencia de algunas páginas web que muestran demasiada información y se vuelven confusas, nuestro producto brinda información de forma sencilla y rápida
 
 # VALIDACIÓN CON 5 USUARIOS 
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/validaciones.png)
