@@ -81,4 +81,4 @@ Es un servicio para conductores que olvidan constantemente los días en los que 
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/tablero.png)
 
 # VALIDACIÓN CON 5 USUARIOS 
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/validaciones.png)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/v1.png)
