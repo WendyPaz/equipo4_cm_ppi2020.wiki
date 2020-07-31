@@ -94,6 +94,10 @@
             ~ y debe haber un registro
 
 ***
+# MAPA DE HISTORIAS DE USUARIO
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/MHI.jpg)
+
+***
 
 # PROTOTIPO DE BAJA FIDELIDAD 
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(2).jpeg)
@@ -106,4 +110,4 @@
 
 ***
 # VALIDACIÓN CON 5 USUARIOS
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/validacion2.png)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/vc2.png)
