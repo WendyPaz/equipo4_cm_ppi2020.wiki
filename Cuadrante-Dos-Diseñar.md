@@ -1,6 +1,6 @@
 # REALIZAR HISTORIAS DE USUARIO Y CRITERIOS DE ACEPTACIÓN
 
-### 1.	Como usuario nuevo en el sistema, requiero un registro para obtener solo información acerca de mi vehículo
+### 1.	Como usuario nuevo en el sistema, requiero un registro para obtener solo información relacionada con mi vehículo
 
 •	Escenario 1: Registro exitoso 
 
@@ -33,8 +33,7 @@
 
 ***
 
-### 2.	Como usuario registrado deseo poder agregar más de 1 vehículo en mi perfil para estar al día con todo lo relacionado con ellos.
-
+### 2.	Como usuario registrado deseo poder agregar más de 1 vehículo en mi perfil
 •	Escenario 1: Registro de varios vehículos
 
             ~ Debido a que el usuario posee más de 1 vehículo
@@ -86,21 +85,25 @@
 
 ***
 
-### 5.	Como usuario registrado quiero tener una opción de Soat para estar informado de cuando puedo renovarlo.
+### 5.	Como usuario registrado quiero tener una opción para registrar mi Soat.
 
 •	Escenario 1: Alertas
 
-            ~ Debido a que el Soat se debe renovar
+            ~ Debido a que cada vehículo debe contar con un soat
 
-            ~ y la mayoría de veces se olvida
+            ~ y debe haber un registro
 
-            ~ cuando el usuario este apunto de vencer su Soat
+***
 
-            ~ entonces la aplicación lo alertará
+# PROTOTIPO DE BAJA FIDELIDAD 
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(2).jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(3).jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(4).jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(1).jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf(5).jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf(7).jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf(6).jpeg)
 
-            ~ y el usuario podrá renovarlo con anticipación
-
-
-
-# HACER MAPA DE HISTORIA DE USUARIOS
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/MHI.jpg)
+***
+# VALIDACIÓN CON 5 USUARIOS
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/validacion2.png)
