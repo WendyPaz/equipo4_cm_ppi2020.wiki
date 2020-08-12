@@ -78,7 +78,7 @@ ________________________________________________________________________________
 Es un servicio para conductores que olvidan constantemente los días en los que tienen pico y placa, se llama Physco (Pico y placa, Herramientas Y Soluciones Completas y Ordenadas), es una aplicación móvil la cual permitirá ver los días los cuales le corresponden pico y placa, y además brinda información acerca de las fechas de vencimiento de su SOAT, y el precio en el cual oscila, genera alertas las cuales le notifican al usuario una fecha cercana a dichas condiciones (Vencimiento del soat, pico y placa). Brinda alternativas de sistemas de transporte limpio (Metro, EnCicla) a diferencia de algunas páginas web que muestran demasiada información y se vuelven confusas, nuestro producto brinda información de forma sencilla y rápida.
 
 # TABLERO DE VISIÓN DEL PRODUCTO
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/tablero.png)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/tablerovision.png)
 
 # VALIDACIÓN CON 5 USUARIOS 
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/v1.png)
