@@ -16,7 +16,7 @@
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf(8).jpeg)
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(1).jpeg)
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf(5).jpeg)
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf(7).jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/cdbca16e-7466-49f1-9be6-d6c6328bdd27.jpg)
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf(6).jpeg)
 
 ***
