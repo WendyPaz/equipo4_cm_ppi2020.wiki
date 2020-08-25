@@ -18,7 +18,7 @@
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(5).jpg)
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(6).jpg)
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(7).jpg)
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(8).jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(8).jpg)
 
 ***
 # VALIDACIÓN CON 5 USUARIOS
