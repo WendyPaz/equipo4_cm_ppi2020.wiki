@@ -14,11 +14,10 @@
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(1).jpeg)
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(2).jpeg)
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(3).jpeg)
-![](
-![](
-![](
-![](
-![](
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(4).jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(5).jpg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(6).jpg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/pdbf%20(7).jpg)
 ![](
 
 ***
