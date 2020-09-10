@@ -25,3 +25,15 @@
 ***
 # VALIDACIÓN CON 5 USUARIOS
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/vc2.png)
+
+***
+
+# CUADRO DE OBJETOS (METODOLOGÍA OOUX)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/ooux.jpeg)
+
+
+***
+
+# PROTOTIPO DE ALTA FIDELIDAD
+
+[PHYSCO](https://marvelapp.com/4j79i4a)
