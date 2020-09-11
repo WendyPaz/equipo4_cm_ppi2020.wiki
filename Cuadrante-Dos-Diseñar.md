@@ -29,12 +29,12 @@
 ***
 
 # CUADRO DE OBJETOS (METODOLOGÍA OOUX)
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/ooux.jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/ooux1.jpeg)
 
 
 ***
 # DIAGRAMA DE FLUJO DE TAREAS
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/DF.png)
+![]()
 
 ***
 
