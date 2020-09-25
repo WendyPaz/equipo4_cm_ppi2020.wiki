@@ -1,4 +1,12 @@
-# VALIDACIÓN CON 5 USUARIOS
+# Frontend desde React JS
+![]()
+
+***
+# Modelo entidad-relación
+![]()
+
+***
+# Servicios de Backend
 ![]()
 
 ***
