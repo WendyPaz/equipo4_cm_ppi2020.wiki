@@ -15,7 +15,7 @@
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/seis.jpg)
 
 ***
-# Modelo Relacional
+# Modelo Lógico de datos
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/modelo.jpg)
 
 ***
