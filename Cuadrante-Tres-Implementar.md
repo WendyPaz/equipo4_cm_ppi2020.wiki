@@ -15,7 +15,7 @@
 
 ***
 # Modelo Relacional
-![]()
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/modelo.jpg)
 
 ***
 # Validación con usuarios 
