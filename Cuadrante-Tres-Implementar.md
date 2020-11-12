@@ -20,4 +20,4 @@
 
 ***
 # Validación con usuarios 
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/v3.jpg)
+![]()
