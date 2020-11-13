@@ -22,6 +22,8 @@
 
 # No me acuerdo
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/code3.jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/code2.jpeg)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/code.jpeg)
 
 # Validación con usuarios 
 ![]()
