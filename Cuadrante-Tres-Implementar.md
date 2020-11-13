@@ -19,5 +19,9 @@
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/modelo.jpg)
 
 ***
+
+# No me acuerdo
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/code3.jpeg)
+
 # Validación con usuarios 
 ![]()
