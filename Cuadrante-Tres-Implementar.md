@@ -21,10 +21,7 @@
 ***
 
 # Base de datos
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/code3.jpeg)
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/code2.jpeg)
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/code.jpeg)
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/bd.jpeg)
+![](https://console.clever-cloud.com/users/me/addons/addon_35a88630-efba-462f-ad26-3548c1449c21)
 
 # Validación con usuarios 
 ![]()
