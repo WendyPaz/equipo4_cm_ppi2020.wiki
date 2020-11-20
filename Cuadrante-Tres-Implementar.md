@@ -16,12 +16,12 @@
 
 ***
 # Modelo Lógico de datos
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/modelo.jpg)
+![]()
 
 ***
 
 # Base de datos
-[Base de datos CLEVER CLOUD](https://console.clever-cloud.com/users/me/addons/addon_35a88630-efba-462f-ad26-3548c1449c21)
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/modelo.jpg)
 
 # Validación con usuarios 
 ![]()
