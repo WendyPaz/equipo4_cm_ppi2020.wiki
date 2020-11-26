@@ -16,12 +16,12 @@
 
 ***
 # Modelo Lógico de datos
-![]()
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/modelol.jpeg)
 
 ***
 
 # Base de datos
-![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/modelo.jpg)
+![]()
 
 # Validación con usuarios 
 ![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/v3.jpg)
