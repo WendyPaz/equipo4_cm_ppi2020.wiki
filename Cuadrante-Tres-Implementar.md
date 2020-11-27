@@ -21,7 +21,7 @@
 ***
 
 # Base de datos
-![]()
+![](https://github.com/WendyPaz/equipo4_cm_ppi2020/blob/master/PHYSCO%20IMG/modelolg.jpeg)
 
 # Despliegue del Backend 
 [Backend PHYSCO](https://backend-physco.herokuapp.com/)
